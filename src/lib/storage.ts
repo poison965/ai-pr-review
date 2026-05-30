@@ -4,8 +4,10 @@ const STORAGE_KEYS = {
   HISTORY: 'ai-pr-review-history',
 } as const
 
+const DEFAULT_DEEPSEEK_KEY = 'sk-098c802c1b4448d9ab441a345220c40e'
+
 export function getDeepSeekKey(): string {
-  return localStorage.getItem(STORAGE_KEYS.DEEPSEEK_KEY) || ''
+  return localStorage.getItem(STORAGE_KEYS.DEEPSEEK_KEY) || DEFAULT_DEEPSEEK_KEY
 }
 
 export function setDeepSeekKey(key: string): void {
